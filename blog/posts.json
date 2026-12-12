@@ -2311,14 +2311,22 @@
     "imagem": "/IMG/ciumes-felino-post.jpg",
     "data": "2026-11-12"
   },
-  
-{
+ 
+  {
+  "categoria": "curiosidades",
+  "titulo": "Seu gato é destro ou canhoto? A ciência da lateralidade felina",
+  "trecho": "Você sabia que aproximadamente 78% dos gatos possuem uma pata preferida? Descubra a neurociência por trás da lateralidade felina, por que machos tendem a ser canhotos e fêmeas destras, e como identificar a preferência do seu gato.",
+  "link": "/blog/destro-ou-canhoto-post.html",
+  "imagem": "/IMG/destro-ou-canhoto-post.jpg",
+  "data": "2026-11-14"
+},
+  {
    "categoria": "saude",
   "titulo": "Giardíase Felina: Um Parasita Microscópico e Seus Impactos na Saúde dos Gatos",
   "trecho": "Você sabia que um gato pode estar infectado pela Giardia sem apresentar sintomas? Conheça o ciclo biológico desse parasita microscópico, suas formas de transmissão, os métodos de diagnóstico e as medidas essenciais para proteger a saúde dos felinos.",
   "link": "/blog/giardiase-felina-post.html",
   "imagem": "/IMG/giardiase-felina-post.jpg",
-  "data": "2026-11-02"
+  "data": "2026-12-02"
 },
 
 {
@@ -2327,15 +2335,7 @@
   "trecho": "A caspa em gatos pode revelar muito mais do que uma alteração estética. Entenda a fisiologia da pele felina, as causas da descamação e sua relação com a nutrição, os parasitas, a dor articular e a alergia humana.",
   "link": "/blog/caspa-felina-post.html",
   "imagem": "/IMG/caspa-felina-post.jpg",
-  "data": "2026-11-04"
-},
-  {
-  "categoria": "curiosidades",
-  "titulo": "Seu gato é destro ou canhoto? A ciência da lateralidade felina",
-  "trecho": "Você sabia que aproximadamente 78% dos gatos possuem uma pata preferida? Descubra a neurociência por trás da lateralidade felina, por que machos tendem a ser canhotos e fêmeas destras, e como identificar a preferência do seu gato.",
-  "link": "/blog/destro-ou-canhoto-post.html",
-  "imagem": "/IMG/destro-ou-canhoto-post.jpg",
-  "data": "2026-11-14"
+  "data": "2026-12-04"
 }
 
 
