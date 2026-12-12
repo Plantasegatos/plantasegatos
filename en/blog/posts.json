@@ -1672,13 +1672,19 @@
   "imagem": "/IMG/ciumes-felino-post.jpg",
   "data": "2026-11-12"
 },
-  
-{
+  {
+  "titulo": "Is Your Cat Right-Pawed or Left-Pawed? The Science of Feline Laterality",
+  "trecho": "Did you know that approximately 78% of cats have a preferred paw? Discover the neuroscience behind feline laterality, why males tend to be left-pawed and females right-pawed, and how to identify your cat's preference.",
+  "link": "/en/blog/destro-ou-canhoto-post.html",
+  "imagem": "/IMG/destro-ou-canhoto-post.jpg",
+  "data": "2026-11-14"
+},
+  {
   "titulo": "Feline Giardiasis: A Microscopic Parasite and Its Impact on Cat Health",
   "trecho": "Did you know that cats can be infected with Giardia without showing symptoms? Discover the life cycle of this microscopic parasite, how it spreads, how it is diagnosed, and the essential measures for protecting feline health.",
   "link": "/en/blog/giardiase-felina-post.html",
   "imagem": "/IMG/Giardiase-felina-post.jpg",
-  "data": "2026-11-02"
+  "data": "2026-12-02"
 },
   
 {
@@ -1686,24 +1692,8 @@
   "trecho": "Feline dandruff can reveal much more than a cosmetic concern. Discover the science behind feline skin, the causes of scaling, and its relationship with nutrition, parasites, joint pain, and human allergies.",
   "link": "/en/blog/caspa-felina-post.html",
   "imagem": "/IMG/caspa-felina-post.jpg",
-  "data": "2026-11-04"
+  "data": "2026-12-04"
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
