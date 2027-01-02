@@ -106,6 +106,10 @@
       padding: 70px 0 100px;
     }
 
+    .chapter-section + .chapter-section {
+      margin-top: 90px;
+    }
+
     .chapter-heading {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -379,25 +383,8 @@
     </p>
   </section>
 
-  <main class="ency-main">
-    <section aria-labelledby="chapterTitle">
-      <div class="chapter-heading">
-        <div>
-          <p class="chapter-label">Capítulo 1</p>
-          <h2 id="chapterTitle">Fundamentos da Genética Felina</h2>
-        </div>
-
-        <p class="chapter-heading__intro">
-          Dos conceitos fundamentais de DNA e cromossomos às relações entre
-          alelos e genes. Cada edição acrescenta uma nova peça à construção
-          do conhecimento.
-        </p>
-      </div>
-
-      <div class="edition-grid" id="editionGrid" aria-live="polite">
-        <p class="loading">Carregando a Enciclopédia…</p>
-      </div>
-    </section>
+  <main class="ency-main" id="chaptersContainer" aria-live="polite">
+    <p class="loading">Carregando a Enciclopédia…</p>
   </main>
 
   <footer class="ency-footer">
@@ -427,7 +414,7 @@
   <script>
     const DATA_URL = "/enciclopedia/enciclopedia.json";
 
-    const grid = document.getElementById("editionGrid");
+    const chaptersContainer = document.getElementById("chaptersContainer");
     const reader = document.getElementById("reader");
     const readerImage = document.getElementById("readerImage");
     const readerTitle = document.getElementById("readerTitle");
@@ -437,7 +424,6 @@
     const readerNext = document.getElementById("readerNext");
     const readerClose = document.getElementById("readerClose");
 
-    let editions = [];
     let currentEdition = null;
     let currentSlide = 0;
 
@@ -446,10 +432,39 @@
       return `${edition.base}${edition.prefixo}${number}.jpg`;
     }
 
-    function renderEditions() {
+    function renderChapters(chapters) {
+      chaptersContainer.innerHTML = "";
+      chapters.forEach((chapter) => {
+        const section = document.createElement("section");
+        section.className = "chapter-section";
+        section.setAttribute("aria-labelledby", "chapterTitle-" + chapter.numero);
+        section.innerHTML = `
+          <div class="chapter-heading">
+            <div>
+              <p class="chapter-label"></p>
+              <h2></h2>
+            </div>
+            <p class="chapter-heading__intro"></p>
+          </div>
+          <div class="edition-grid"></div>
+        `;
+        section.querySelector(".chapter-label").textContent = "Capítulo " + chapter.numero;
+        const heading = section.querySelector("h2");
+        heading.id = "chapterTitle-" + chapter.numero;
+        heading.textContent = chapter.titulo;
+        section.querySelector(".chapter-heading__intro").textContent =
+          chapter.numero === 1
+            ? "Dos conceitos fundamentais de DNA e cromossomos às relações entre alelos e genes. Cada edição acrescenta uma nova peça à construção do conhecimento."
+            : (chapter.descricao || chapter.edicoes.length + " edições disponíveis para leitura.");
+        renderEditions(chapter, section.querySelector(".edition-grid"));
+        chaptersContainer.appendChild(section);
+      });
+    }
+
+    function renderEditions(chapter, grid) {
       grid.innerHTML = "";
 
-      editions.forEach((edition) => {
+      chapter.edicoes.forEach((edition) => {
         const article = document.createElement("article");
         article.className = "edition-card";
 
@@ -477,19 +492,19 @@
           </div>
         `;
 
-        button.addEventListener("click", () => openEdition(edition));
+        button.addEventListener("click", () => openEdition(edition, chapter));
         article.appendChild(button);
         grid.appendChild(article);
       });
     }
 
-    function openEdition(edition) {
+    function openEdition(edition, chapter) {
       currentEdition = edition;
       currentSlide = 1;
 
       readerTitle.textContent = edition.titulo;
       readerEdition.textContent =
-        `Capítulo 1 · Edição ${String(edition.numero).padStart(2, "0")}`;
+        `Capítulo ${chapter.numero} · Edição ${String(edition.numero).padStart(2, "0")}`;
 
       reader.classList.add("is-open");
       document.body.classList.add("reader-open");
@@ -552,18 +567,18 @@
         return response.json();
       })
       .then((data) => {
-        const chapter = data.capitulos?.[0];
+        const chapters = data.capitulos;
 
-        if (!chapter || !Array.isArray(chapter.edicoes)) {
+        if (!Array.isArray(chapters) || chapters.length === 0 ||
+            !chapters.every(chapter => Array.isArray(chapter.edicoes))) {
           throw new Error("Estrutura do JSON não reconhecida.");
         }
 
-        editions = chapter.edicoes;
-        renderEditions();
+        renderChapters(chapters);
       })
       .catch((error) => {
         console.error("Erro ao carregar a Enciclopédia:", error);
-        grid.innerHTML = `
+        chaptersContainer.innerHTML = `
           <p class="error">
             Não foi possível carregar as edições da Enciclopédia.
           </p>
