@@ -78,7 +78,114 @@
           "capa": "/IMG/enciclopedia/capitulo-01/e08/c01-e08-capa.jpg",
           "base": "/IMG/enciclopedia/capitulo-01/e08/",
           "prefixo": "c01-e08-",
+                    "slides": 10
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "numero": 2,
+      "titulo": "Cores e Padrões",
+      "pasta": "capitulo-02",
+      "edicoes": [
+        {
+          "id": "e01",
+          "numero": 1,
+          "titulo": "A origem das cores",
+          "capa": "/IMG/enciclopedia/capitulo-02/e01/c02-e01-capa.jpg",
+          "base": "/IMG/enciclopedia/capitulo-02/e01/",
+          "prefixo": "c02-e01-",
+          "slides": 11
+        },
+        {
+          "id": "e02",
+          "numero": 2,
+          "titulo": "Do preto ao canela",
+          "capa": "/IMG/enciclopedia/capitulo-02/e02/c02-e02-capa.jpg",
+          "base": "/IMG/enciclopedia/capitulo-02/e02/",
+          "prefixo": "c02-e02-",
+          "slides": 11
+        },
+        {
+          "id": "e03",
+          "numero": 3,
+          "titulo": "Diluição das cores",
+          "capa": "/IMG/enciclopedia/capitulo-02/e03/c02-e03-capa.jpg",
+          "base": "/IMG/enciclopedia/capitulo-02/e03/",
+          "prefixo": "c02-e03-",
           "slides": 10
+        },
+        {
+          "id": "e04",
+          "numero": 4,
+          "titulo": "A genética dos gatos laranjas",
+          "capa": "/IMG/enciclopedia/capitulo-02/e04/c02-e04-capa.jpg",
+          "base": "/IMG/enciclopedia/capitulo-02/e04/",
+          "prefixo": "c02-e04-",
+          "slides": 11
+        },
+        {
+          "id": "e05",
+          "numero": 5,
+          "titulo": "Colourpoint e temperatura",
+          "capa": "/IMG/enciclopedia/capitulo-02/e05/c02-e05-capa.jpg",
+          "base": "/IMG/enciclopedia/capitulo-02/e05/",
+          "prefixo": "c02-e05-",
+          "slides": 12
+        },
+        {
+          "id": "e06",
+          "numero": 6,
+          "titulo": "Smoke e Silver",
+          "capa": "/IMG/enciclopedia/capitulo-02/e06/c02-e06-capa.jpg",
+          "base": "/IMG/enciclopedia/capitulo-02/e06/",
+          "prefixo": "c02-e06-",
+          "slides": 13
+        },
+        {
+          "id": "e07",
+          "numero": 7,
+          "titulo": "A genética dos gatos rajados",
+          "capa": "/IMG/enciclopedia/capitulo-02/e07/c02-e07-capa.jpg",
+          "base": "/IMG/enciclopedia/capitulo-02/e07/",
+          "prefixo": "c02-e07-",
+          "slides": 11
+        },
+        {
+          "id": "e08",
+          "numero": 8,
+          "titulo": "O vermelho do abissínio",
+          "capa": "/IMG/enciclopedia/capitulo-02/e08/c02-e08-capa.jpg",
+          "base": "/IMG/enciclopedia/capitulo-02/e08/",
+          "prefixo": "c02-e08-",
+          "slides": 8
+        },
+        {
+          "id": "e09",
+          "numero": 9,
+          "titulo": "Tuxedo — A elegância tem genética",
+          "capa": "/IMG/enciclopedia/capitulo-02/e09/c02-e09-capa.jpg",
+          "base": "/IMG/enciclopedia/capitulo-02/e09/",
+          "prefixo": "c02-e09-",
+          "slides": 12
+        },
+        {
+          "id": "e10",
+          "numero": 10,
+          "titulo": "Quando o branco desenha a pelagem",
+          "capa": "/IMG/enciclopedia/capitulo-02/e10/c02-e10-capa.jpg",
+          "base": "/IMG/enciclopedia/capitulo-02/e10/",
+          "prefixo": "c02-e10-",
+          "slides": 11
+        },
+        {
+          "id": "e11",
+          "numero": 11,
+          "titulo": "Brancos que não são",
+          "capa": "/IMG/enciclopedia/capitulo-02/e11/c02-e11-capa.jpg",
+          "base": "/IMG/enciclopedia/capitulo-02/e11/",
+          "prefixo": "c02-e11-",
+          "slides": 12
         }
       ]
     }
